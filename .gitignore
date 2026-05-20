@@ -1,0 +1,42 @@
+# Arquivos compilados Java
+out/
+bin/
+*.class
+
+# Build tools
+target/
+build/
+*.jar
+*.war
+*.ear
+
+# IDEs — IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# IDEs — Eclipse
+.classpath
+.project
+.settings/
+
+# IDEs — NetBeans
+nbproject/
+nbbuild/
+nbdist/
+
+# VS Code — configurações pessoais (manter settings.json do projeto se quiser)
+.vscode/launch.json
+.vscode/tasks.json
+
+# Claude Code (configurações locais da ferramenta)
+.claude/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
